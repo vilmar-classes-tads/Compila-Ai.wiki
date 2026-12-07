@@ -1,30 +1,15 @@
-# Listagem Administrativa de Projetos
+# Listagem administrativa
 
-**Issue relacionada:** [#5 – Listagem de projetos para perfis administrativos com filtros](https://github.com/vilmar-classes-tads/Compila-Ai/issues/5)
+[Home](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/Home) · [Issue #5](https://github.com/vilmar-classes-tads/Compila-Ai/issues/5)
 
-## CT-05 – Restringir a visualização de projetos por campus
-
-**ID:** CT-05
-
-**Título:** Validação da restrição de visualização de projetos conforme o campus do gestor.
-
-**Pré-condições:**
-* O sistema deve estar acessível.
-* O usuário deve estar autenticado como Gestor do Campus Recife.
-* Devem existir projetos cadastrados em diferentes campi.
-* Os projetos devem estar em etapas cuja visualização seja permitida ao gestor.
-
-**Dados:**
-* Perfil: Gestor
-* Campus do usuário: Recife
-* Projeto A: Campus Recife
-* Projeto B: Campus Olinda
-* Projeto C: Campus Jaboatão dos Guararapes
-
-| Passo | Ação/Passos | Resultado Esperado |
+| Caso | Objetivo | Técnica |
 | :--- | :--- | :--- |
-| 1 | O usuário acessa a listagem administrativa de projetos. | O sistema apresenta a listagem de projetos disponíveis para o perfil autenticado. |
-| 2 | O usuário consulta os projetos sem aplicar filtros adicionais. | O sistema apresenta o Projeto A, pertencente ao Campus Recife. |
-| 3 | O usuário verifica a presença dos projetos pertencentes aos demais campi. | O sistema não apresenta os projetos B e C, respeitando a restrição de acesso do gestor. |
-
----
+| [CT-032](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-032) | Listar todos os projetos como Administrador Geral | PE |
+| [CT-033](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-033) | Filtrar projetos por edital | PE |
+| [CT-034](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-034) | Filtrar projetos por campus | PE |
+| [CT-035](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-035) | Filtrar projetos por área | PE |
+| [CT-036](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-036) | Filtrar projetos por status | PE |
+| [CT-037](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-037) | Combinar filtros com e sem resultados | PE |
+| [CT-038](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-038) | Restringir a consulta por campus e etapa | Permissões |
+| [CT-039](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-039) | Baixar anexo de outro autor | Permissões |
+| [CT-040](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-040) | Baixar plano de outro autor | Permissões |

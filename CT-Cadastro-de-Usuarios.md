@@ -1,31 +1,13 @@
-# Cadastro de Usuários
+# Cadastro de usuários
 
-**Issue relacionada:** [#1 – Cadastro de usuários](https://github.com/vilmar-classes-tads/Compila-Ai/issues/1)
+[Home](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/Home) · [Issue #1](https://github.com/vilmar-classes-tads/Compila-Ai/issues/1)
 
-## CT-01 – Cadastro de usuário com dados válidos
-
-**ID:** CT-01
-
-**Título:** Cadastro de usuário com senha no limite mínimo permitido.
-
-**Pré-condições:**
-* O sistema deve estar acessível.
-* O usuário deve estar na tela de cadastro.
-* O CPF e o e-mail informados não devem estar cadastrados no sistema.
-
-**Dados:**
-* Nome completo: João da Silva
-* CPF: 529.982.247-25
-* E-mail institucional: joao.silva@ifpe.edu.br
-* Senha: Abc123
-* Campus: Recife
-* Área de formação: Ciência da Computação
-* Titulação: Mestre
-
-| Passo | Ação/Passos | Resultado Esperado |
+| Caso | Objetivo | Técnica |
 | :--- | :--- | :--- |
-| 1 | O usuário preenche todos os campos obrigatórios. | O sistema permite o preenchimento dos dados. |
-| 2 | O usuário informa uma senha com exatamente 6 caracteres. | O sistema aceita a senha por atender ao tamanho mínimo permitido. |
-| 3 | O usuário clica no botão de cadastro. | O sistema realiza o cadastro, apresenta uma mensagem de sucesso e redireciona o usuário para a tela de login. |
-
----
+| [CT-001](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-001) | Validar o tamanho mínimo da senha | PE e AVL |
+| [CT-002](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-002) | Validar campos obrigatórios | PE |
+| [CT-003](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-003) | Impedir CPF duplicado, inclusive sem máscara | PE |
+| [CT-004](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-004) | Impedir e-mail duplicado com diferença de caixa | PE |
+| [CT-005](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-005) | Persistir campos opcionais | Cadastro válido |
+| [CT-006](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-006) | Atribuir perfis padrão | Permissões |
+| [CT-007](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-007) | Verificar armazenamento da senha | Inspeção técnica |

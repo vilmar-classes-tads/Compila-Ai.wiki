@@ -1,35 +1,12 @@
-# Gerenciamento de Membros e Planos de Trabalho
+# Membros e planos de trabalho
 
-**Issue relacionada:** [#4 – Adicionar e remover membros](https://github.com/vilmar-classes-tads/Compila-Ai/issues/4)
+[Home](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/Home) · [Issue #4](https://github.com/vilmar-classes-tads/Compila-Ai/issues/4)
 
-## CT-04 – Validar o limite de planos de trabalho
-
-**ID:** CT-04
-
-**Título:** Validação do limite máximo de quatro planos de trabalho por projeto.
-
-**Pré-condições:**
-* O sistema deve estar acessível.
-* O usuário deve estar autenticado como Coordenador.
-* O projeto deve estar em situação de rascunho.
-* O projeto deve possuir dois planos de trabalho cadastrados.
-* Devem existir três bolsistas disponíveis para receber novos planos de trabalho.
-
-**Dados:**
-* Bolsista 3: Discente 3
-* Plano de trabalho: plano_03.pdf
-* Bolsista 4: Discente 4
-* Plano de trabalho: plano_04.pdf
-* Bolsista 5: Discente 5
-* Plano de trabalho: plano_05.pdf
-* Limite máximo permitido: 4 planos de trabalho
-
-| Passo | Ação/Passos | Resultado Esperado |
+| Caso | Objetivo | Técnica |
 | :--- | :--- | :--- |
-| 1 | O usuário acessa o gerenciamento de planos de trabalho do projeto. | O sistema apresenta os dois planos cadastrados. |
-| 2 | O usuário adiciona o terceiro plano de trabalho. | O sistema permite o cadastro, totalizando três planos de trabalho. |
-| 3 | O usuário adiciona o quarto plano de trabalho. | O sistema permite o cadastro, atingindo o limite máximo de quatro planos de trabalho. |
-| 4 | O usuário tenta adicionar o quinto plano de trabalho. | O sistema impede o cadastro e informa que o limite máximo de planos foi atingido. |
-| 5 | O usuário consulta novamente os planos cadastrados. | O sistema mantém os quatro planos de trabalho anteriormente cadastrados. |
-
----
+| [CT-026](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-026) | Incluir membro na equipe | PE |
+| [CT-027](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-027) | Remover vínculo de participante | Fluxo válido |
+| [CT-028](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-028) | Vincular o primeiro plano a um voluntário | PE |
+| [CT-029](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-029) | Incluir o terceiro plano abaixo do limite | PE e AVL |
+| [CT-030](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-030) | Aceitar o quarto plano no limite | PE e AVL |
+| [CT-031](https://github.com/vilmar-classes-tads/Compila-Ai/wiki/CT-031) | Bloquear o quinto plano em equipe mista | PE e AVL |
